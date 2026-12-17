@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:45:24Z",
+  "generated_at": "2026-12-17T08:46:59Z",
   "installation_id": "3d07beea-aa5a-4c06-9e72-05a5d1111d2b",
   "integrity_flags": [],
-  "log_head_hash": "85d81d7ce140e0be3a7bc08a07a8e6a11db60c1bd482f02966ff9496294f91e2",
-  "log_head_seq": 38,
-  "previous_commit": "411522442aad5a329d7316742888fa771839c1ba",
-  "previous_snapshot_hash": "6f33e0295c419a5b37f0ad1ded99f1f1d8a8b34cd85b38644ecf7ebdef7055d7",
+  "log_head_hash": "6b15b2d74d948e8341778fd073f05f1b4716fcf820dd5042383d5dca513bc800",
+  "log_head_seq": 42,
+  "previous_commit": "1e1175922c6ca29def418b92d0b066f8a322a771",
+  "previous_snapshot_hash": "c748301a82352bf0bb53bf32547633552783814154f59312af688a9114730a4f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "ead9b459-66a7-4fa0-8b3f-c1868d920c40",
+  "snapshot_id": "336f161e-60de-4a47-be7c-aa1fa9097490",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -293,7 +293,10 @@
         ],
         "activities_passed": 11,
         "activities_total": 14,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 2000
+        },
         "module_id": "m2-encapsulation"
       },
       {
